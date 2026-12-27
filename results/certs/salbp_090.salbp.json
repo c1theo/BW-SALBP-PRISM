@@ -1,0 +1,7 @@
+{
+  "n": 28, "cycle_time": 205,
+  "num_stations": 5,
+  "blind_lb": 5,
+  "proven_opt": true,
+  "station_of": [1,2,5,5,1,2,5,1,1,2,4,2,3,5,5,4,3,5,2,4,1,5,5,1,4,1,4,5]
+}

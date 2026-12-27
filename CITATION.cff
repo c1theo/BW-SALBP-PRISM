@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use BW-SALBP-PRISM, please cite this preprint and repository."
+title: "BW-SALBP-PRISM: Bidirectional Modified Hoffmann, Exact 320-Bit Branch-Bound-and-Remember, and Subset-Sum Feasibility Squeezing Across All 269 Official Scholl SALBP-1 Benchmarks"
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: BespokeWorks AI Ltd
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+date-released: 2026-12-27
+license: MIT
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-SALBP-PRISM"
